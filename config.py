@@ -68,6 +68,7 @@ REVIEWS_YANDEX_URL = 'https://yandex.kz/maps/org/128535523648/?ll=63.622470%2C53
 
 # Ипотечный блок (4) - Уровень 1
 MORTGAGE_SCRIPT_URL = 'https://docs.google.com/spreadsheets/d/1oD8vdZI0SEz71Ik8vF6h_2k7BpiNgzJM/edit#gid=1623508721'
+MORTGAGE_SUPPORT_PRICE_URL = 'https://docs.google.com/presentation/d/1kk3tWpAsSQaH6PRxILMaD9HVPEGa5WKg/edit?slide=id.p1#slide=id.p1'
 BANK_COMMISSION_URL = 'https://drive.google.com/file/d/1eilDwscq_zGIZr2mDz9O0_telrjR8Guv/view?usp=sharing'
 APPRAISAL_COMPANIES_URL = 'https://docs.google.com/spreadsheets/d/17N6xtUHzd90aFNtw1g2zQTSeMQKass9F/edit?usp=sharing&ouid=118107650400863849368&rtpof=true&sd=true'
 KAZAKHSTAN_BANK_CHEAT_SHEET_URL = 'https://docs.google.com/spreadsheets/d/1p60JJg5j-jr1q2NZf72azbme7WxCMU1k/edit?gid=884968483#gid=884968483'
