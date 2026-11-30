@@ -360,6 +360,7 @@ def create_mortgage_menu_l1():
     markup = types.InlineKeyboardMarkup(row_width=1)
     markup.add(
         types.InlineKeyboardButton("Скрипт для риэлтеров - ипотека", url=config.MORTGAGE_SCRIPT_URL),
+        types.InlineKeyboardButton("Прайс на ипотечное сопровождение", url=config.MORTGAGE_SUPPORT_PRICE_URL),
         types.InlineKeyboardButton("Комиссии банков при снятии денежных средств", url=config.BANK_COMMISSION_URL),
         types.InlineKeyboardButton("Список оценочных компании", url=config.APPRAISAL_COMPANIES_URL),
         types.InlineKeyboardButton("Шпаргалка по банкам Казахстан", url=config.KAZAKHSTAN_BANK_CHEAT_SHEET_URL),
