@@ -404,7 +404,8 @@ def create_new_buildings_menu_l1():
         types.InlineKeyboardButton("Общая информация о жилых комплексах", url=config.NEW_BUILDINGS_GENERAL_INFO_URL),
         types.InlineKeyboardButton("Квартира от ИНВЕСТОРА", url=config.NEW_BUILDINGS_INVESTOR_URL),
         types.InlineKeyboardButton("✅ С актом ввода", callback_data='nb_with_act'),
-        types.InlineKeyboardButton("🏗️ Без акта ввода", callback_data='nb_without_act'),
+        # «Без акта ввода» временно скрыто. Вернуть:
+        # types.InlineKeyboardButton("🏗️ Без акта ввода", callback_data='nb_without_act'),
         types.InlineKeyboardButton("⬅️ Назад", callback_data='back_to_main'),
         types.InlineKeyboardButton("🏠 Главное меню", callback_data='back_to_main'),
     )
